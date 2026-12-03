@@ -19,10 +19,6 @@ An AI-powered mock interview application designed to help students and job seeke
 - PyPDF
 - gTTS
 
-## 📸 Project Screenshot
-
-![AI Mock Interview Platform](screenshot%2026-12-04%20000703.png)
-
 ## 🌐 Live Demo
 
 [Click here to try the AI Mock Interview Platform](https://ai-mock-interview-6-145a.onrender.com/)
